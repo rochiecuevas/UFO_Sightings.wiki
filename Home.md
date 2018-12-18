@@ -1,5 +1,7 @@
 # Welcome to the UFO Sightings wiki!
 
+![landing-page](https://github.com/rochiecuevas/UFO_Sightings/blob/master/index-screenshot.png)
+
 **Table of contents**
 
 1. [Introduction](https://github.com/rochiecuevas/UFO_Sightings/wiki/Introduction)
