@@ -2,12 +2,8 @@
 
 ![landing-page](https://github.com/rochiecuevas/UFO_Sightings/blob/master/index-screenshot.png)
 
-**Table of contents**
+**Aliens Among Us** converts the [UFO Sightings](https://github.com/rochiecuevas/UFO_Sightings/blob/master/data.js) dataset, which is presented as an array of objects, into a HTML table through the use of [d3.js](https://d3js.org/) and plotted into bar graphs using [plotly.js](https://plot.ly/javascript/). 
 
-1. [Introduction](https://github.com/rochiecuevas/UFO_Sightings/wiki/Introduction)
-1. [Setting up the index.html file](https://github.com/rochiecuevas/UFO_Sightings/wiki/Setting-up-the-index.html)
-1. [Developing the hero section](https://github.com/rochiecuevas/UFO_Sightings/wiki/3.-Developing-the-hero-section)
-1. Converting an array of objects to a HTML table
-1. Creating bar graphs
+The table is filterable based on date, country, state, city, and alien ship shape (in that order). Hovering over the graphs show the number of sightings. These visualisations allow one to develop insights about the UFO sightings eyewitnesses have reported in the first half of January 2010.
     
 
