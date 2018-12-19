@@ -12,3 +12,6 @@ There are three files containing the codes used in creating the page:
 1. [main.css](https://github.com/rochiecuevas/UFO_Sightings/blob/master/main.css): the customised styles that were not included in Bootstrap CSS.
 
 The following pages detail how the UFO sightings data was converted from an array of objects into a HTML table and into graphs.
+***
+*\ **Filtering:** Calculating the number of possible ways of filtering the table with four categories require computing the permutations (Eq.1). 
+> ![eqn P(n,r)= \frac{n!}{\left (n-r!  \right )}](https://latex.codecogs.com/png.latex?P%28n%2Cr%29%3D%20%5Cfrac%7Bn%21%7D%7B%5Cleft%20%28n-r%21%20%5Cright%20%29%7D)
