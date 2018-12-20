@@ -15,12 +15,4 @@ The following pages detail how the UFO sightings data was converted from an arra
 
 --
 
-**Note:** There are 24 possible orders for filtering the table 
- 
-![eqn P(n,r)= \frac{n!}{\left (n-r!  \right )}](https://latex.codecogs.com/png.latex?P%28n%2Cr%29%3D%20%5Cfrac%7Bn%21%7D%7B%5Cleft%20%28n-r%21%20%5Cright%20%29%7D)
-
-Hence, there are 24 possible ways of filtering the table using the four select fields.
-
-![eqn P(4,4)= \frac{4!}{\left (4-4!  \right )} =\frac{4!}{1!}=4!=4\times3\times2\times1=24 ](https://latex.codecogs.com/png.latex?P%284%2C4%29%3D%20%5Cfrac%7B4%21%7D%7B%5Cleft%20%284-4%21%20%5Cright%20%29%7D%20%3D%5Cfrac%7B4%21%7D%7B1%21%7D%3D4%21%3D4%5Ctimes3%5Ctimes2%5Ctimes1%3D24)
-
-As of December 20, only one of the permutations have been successfully implemented in the code. More permutations will be added.
+**Note:** There are 24 possible orders for filtering the table. As of December 20, only one of the permutations has been successfully implemented in the code. More permutations will be added.
