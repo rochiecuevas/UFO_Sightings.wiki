@@ -4,7 +4,7 @@
 
 **Aliens Among Us** is the product of converting the [UFO Sightings](https://github.com/rochiecuevas/UFO_Sightings/blob/master/data.js) dataset, which is presented as an array of objects, into a HTML table through the use of [d3.js](https://d3js.org/) and plotting the data into bar graphs using [plotly.js](https://plot.ly/javascript/). 
 
-The table is filterable based on date, country, state, city, and alien ship shape (in that order; see Note). Hovering over the graphs show the number of sightings. These visualisations allow one to develop insights about the UFO sightings eyewitnesses have reported in the first half of January 2010.
+The table is filterable based on date, country, state, city, and alien ship shape. Hovering over the graphs show the number of sightings. These visualisations allow one to develop insights about the UFO sightings eyewitnesses have reported in the first half of January 2010.
     
 There are three files containing the codes used in creating the page:
 1. [index.html](https://github.com/rochiecuevas/UFO_Sightings/blob/master/index.html): the table containing UFO sightings. It has been made viewable for big screens, mobile phones, and tablets.
@@ -12,7 +12,3 @@ There are three files containing the codes used in creating the page:
 1. [main.css](https://github.com/rochiecuevas/UFO_Sightings/blob/master/main.css): the customised styles that were not included in Bootstrap CSS.
 
 The following pages detail how the UFO sightings data was converted from an array of objects into a HTML table and into graphs.
-
---
-
-**Note:** There are 24 possible orders for filtering the table. As of December 20, only one of the permutations has been successfully implemented in the code. More permutations will be added.
